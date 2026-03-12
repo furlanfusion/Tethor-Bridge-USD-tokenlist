@@ -1,0 +1,24 @@
+{
+ "name": "Tethor Bridge USD Token List",
+ "timestamp": "2026-03-12T00:00:00Z",
+ "version": {
+  "major": 1,
+  "minor": 0,
+  "patch": 0
+ },
+ "keywords": [
+  "usdt",
+  "defi",
+  "token"
+ ],
+ "tokens": [
+  {
+   "chainId": 1,
+   "address": "0xdd3B0e49CF6599bdECe155387E247Ad633c73E1E",
+   "name": "Tethor Bridge USD",
+   "symbol": "USDT",
+   "decimals": 9,
+   "logoURI": "https://raw.githubusercontent.com/furlanfusion/btcbr-tokenlist/main/logo.png"
+  }
+ ]
+}
